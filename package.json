@@ -4,7 +4,7 @@
     "googleapis": "190.0.0",
     "pdfkit": "0.21.0",
     "qrcode": "1.5.4",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
