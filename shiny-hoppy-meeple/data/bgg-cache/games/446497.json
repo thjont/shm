@@ -1,0 +1,30 @@
+{
+  "id": 446497,
+  "name": "Hot Streak",
+  "year": 2025,
+  "thumbnail": "/images/games/446497-thumb.webp",
+  "image": "/images/games/446497.webp",
+  "image_width": 900,
+  "image_height": 402,
+  "description": "Hot Streak is a game for hard luck gamblers who love to bet on and scream at the racers, who in this case happen to be mascots who may (or may not) keep running in the right direction.\n\nAt the start of the game, set up the racing deck with one card for each mascot and a number of random cards based on the player count. Reveal these cards to all players, after which players draft a betting ticket from those on display, then in reverse order draft a second bet. For each bet, you can play it safe — or flip it to the risky side, which might pay out more - or cost you money if you lose. After betting, each player chooses one of three cards in their hand to secretly add to the racing deck.\n\nShuffle the deck, burn three cards, then reveal cards one by one from the deck, moving the mascots along the track, with them sometimes swerving into another lane and knocking over another racer, sometimes turning around, sometimes all moving at once, and sometimes just going backwards! If a racer runs off the track or would be knocked over while already fallen, they're disqualified. If needed, shuffle all cards in the deck, burn three cards again, and keep racing until all four spots on the box podium are filled. Pay out bets based on these results.\n\nFor races #2-3, first deal each player a random card from the deck, then place bets again, then have each player contribute a card from their hand to the deck. After race #3, everyone tallies their money.",
+  "min_players": 2,
+  "max_players": 99,
+  "playing_time": 20,
+  "min_age": 6,
+  "type": "boardgame",
+  "expansion": false,
+  "categories": [
+    "Humor",
+    "Party Game",
+    "Racing"
+  ],
+  "mechanics": [
+    "Betting and Bluffing",
+    "Moving Multiple Units",
+    "Open Drafting"
+  ],
+  "rating_bayes_average": 7.23197,
+  "rating_average_weight": 1.2157,
+  "thumbnail_source": "https://cf.geekdo-images.com/co36SqyPYlM1QwVW6XSwyQ__small/img/dur_aXLM90CAW7CE_Tt5wjADaJk=/fit-in/200x150/filters:strip_icc()/pic8933083.jpg",
+  "image_source": "https://cf.geekdo-images.com/co36SqyPYlM1QwVW6XSwyQ__original/img/ErbrDNguZzKtnCCAUiQCh1xwldc=/0x0/filters:format(jpeg)/pic8933083.jpg"
+}
